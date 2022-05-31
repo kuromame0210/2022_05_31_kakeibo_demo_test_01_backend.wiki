@@ -1,0 +1,2 @@
+ローカルフォルダの以下のパスに存在
+/Users/kurosawaryoufutoshi/MyDocument/勉強/work/laravelTest/sakura_laraveltest_01
